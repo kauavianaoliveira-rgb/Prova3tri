@@ -1,0 +1,10 @@
+header,
+footer{
+ display: flex;
+    flex-direction: column;
+    align-items: itens;
+    justify-content: center;
+    text-align: center;
+    background-color: yellow;
+    color: white;
+}
